@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora Skin Co</title>
+  <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+     <div class="logo-section">
+      <img src="../skincare product/b7ac4ff1-4b80-4eb6-b551-151bcfbbbf29-removebg-preview 1.png" alt="Aurora Skin Co Logo" class="logo-img">
+      <h2 class="logo-text">Aurora Skin Co</h2>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search product category">
+      <button class="search-btn">🔍</button>
+    </div>
+
+    <div class="header-icons">
+      <img src="../skincare product/login.png" alt="Profile" class="profile-img" id="accountBtn">
+      <span class="icon">♡</span>
+      <span class="icon cart">🛒</span>
+      <span class="icon bell" id="notifyBtn">🔔</span>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="categories.html">Categories</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact us</a>
+  </nav>
+
+  <!-- Dropdown Menu -->
+    <div class="dropdown" id="accountMenu">
+      <h3>My Accounts</h3>
+      <ul>
+        <li><a href="personal.html">Personal Information →</a></li>
+        <li><a href="order.html">My order →</a></li>
+        <li><a href="track.html">Tracking order →</a></li>
+        <li><a href="manager.html">Password Manager →</a></li>
+        <li><a href="logout.html">Logout →</a></li>
+      </ul>
+    </div>
+
+  <!-- Notification Banner -->
+  <div class="notification-banner" id="notifyBanner">
+    <span class="close-btn" id="closeBanner">✖</span>
+    <p>
+      <strong>Glow Alert!</strong> Your favorite skincare essential is here! <br><br>
+      Discover the secret to radiant, healthy skin with our new 
+      <strong>[Product Name]</strong>. Packed with nourishing ingredients and dermatologist-approved for daily use, it’s the perfect addition to your skincare routine.
+    </p>
+  </div>
+
+  <section class="checkout-container">
+  <!-- Billing Form -->
+  <div class="billing-section">
+    <h2>Billing Details</h2>
+    <form>
+      <div class="name-fields">
+        <div class="form-group">
+          <label>First Name*</label>
+          <input type="text" placeholder="Ex.John">
+        </div>
+        <div class="form-group">
+          <label>Last Name*</label>
+          <input type="text" placeholder="Ex.Doe">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Country*</label>
+        <select>
+          <option>Select Country</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Street Address*</label>
+        <input type="text" placeholder="Enter Street Address">
+      </div>
+
+      <div class="form-group">
+        <label>City*</label>
+        <select>
+          <option>Select City</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>State*</label>
+        <input type="text" placeholder="Select State">
+      </div>
+
+      <div class="form-group">
+        <label>Zip Code*</label>
+        <input type="text" placeholder="Select Zipcode">
+      </div>
+
+      <div class="form-group">
+        <label>Phone*</label>
+        <input type="tel" placeholder="Enter Phone number">
+      </div>
+
+      <div class="form-group">
+        <label>E-Mail*</label>
+        <input type="email" placeholder="Enter E-mail Id">
+      </div>
+
+      <div class="delivery-options">
+        <button type="button" class="secondary-btn">Use a different billing address</button>
+        <button type="button" class="secondary-btn active">Same as shipping address</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Order Summary -->
+  <div class="summary-section">
+    <h3>Order Summary</h3>
+    <div class="summary-box">
+      <p><strong>Items:</strong> 1</p>
+      <p><strong>Subtotal:</strong> Rs.1000</p>
+      <p><strong>Shipping:</strong> Rs.0.00</p>
+      <p><strong>Taxes:</strong> Rs.0.00</p>
+      <p><strong>Coupon Discount:</strong> Rs.150</p>
+      <hr>
+      <p class="total"><strong>Total:</strong> Rs.850</p>
+      <button class="proceed-btn">Proceed to Pay</button>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="../skincare product/b7ac4ff1-4b80-4eb6-b551-151bcfbbbf29-removebg-preview 1.png" alt="Aurora Skin Co Logo" class="footer-img">
+        <h3>Aurora Skin Co</h3>
+      </div>
+
+      <!-- About Us -->
+      <div class="footer-column">
+        <h4>About Us</h4>
+        <ul>
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact & Social -->
+      <div class="footer-column">
+        <h4>Contact & Social</h4>
+        <p>123 Saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p><a href="mailto:Aur@auroraskinco.com">Aur@auroraskinco.com</a></p>
+        <p class="copy">© 2025 Aurora Skin Co. All rights reserved.</p>
+        <p class="policy">
+          <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a>
+        </p>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-follow">
+        <h4>Follow Us On :</h4>
+        <div class="social-icons">
+          <img src="../skincare product/set-facebook-twitter-instagram-youtube-icons-social-media-black-colored-illustration-196204585.webp" alt="social-icons">
+        </div>
+      </div>
+      <img src="../skincare product/7f05010c-beab-4a8b-b879-b05ccee3f9cb 1.png" alt="Skincare Model" class="footer-side-img">
+    </div>
+  </footer>
+
+  <script>
+    // Dropdown toggle
+    const accountBtn = document.getElementById('accountBtn');
+    const accountMenu = document.getElementById('accountMenu');
+    accountBtn.onclick = () => accountMenu.classList.toggle('show');
+  </script>
+  <script>
+    // Notification Toggle
+    const notifyBtn = document.getElementById("notifyBtn");
+    const notifyBanner = document.getElementById("notifyBanner");
+    const closeBanner = document.getElementById("closeBanner");
+
+    notifyBtn.addEventListener("click", () => {
+      notifyBanner.style.display = "block";
+    });
+
+    closeBanner.addEventListener("click", () => {
+      notifyBanner.style.display = "none";
+    });
+  </script>
+
+  
+  <script>
+    // FAQ toggle script
+    const questions = document.querySelectorAll(".faq-question");
+    questions.forEach(q => {
+      q.addEventListener("click", () => {
+        q.classList.toggle("active");
+        const answer = q.nextElementSibling;
+        if (answer.style.maxHeight) {
+          answer.style.maxHeight = null;
+        } else {
+          answer.style.maxHeight = answer.scrollHeight + "px";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
